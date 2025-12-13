@@ -1,5 +1,6 @@
 import SkeletonItem from "./SkeletonItem";
 import { useId } from "react";
+import { clsx } from "clsx";
 export const ProductImageSkeleton = ({ className }: { className: string }) => (
 	<SkeletonItem
 		variant="pill"
@@ -26,7 +27,7 @@ export const DiscountSkeleton = () => (
 export const ProductCardSkeleton = () => {
 	return (
 		<div className="product-card-skeleton">
-			<ProductImageSkeleton className="mb-4" />
+			<ProductImageSkeleton className="product-image-skeleton mb-4" />
 			<ColorLabelSkeleton />
 			<TitleLabelSkeleton />
 			<div className="price-discount">
@@ -43,17 +44,10 @@ export const ProductCardSkeleton = () => {
 
 export const ProductCardSkeletonGallery = ({
 	productCardSkeletonSize = 9,
-	numOfColumns = 3,
-}: { productCardSkeletonSize?: number; numOfColumns?: number }) => {
+	className,
+}: { productCardSkeletonSize?: number; className?: string }) => {
 	return (
-		<div
-		style={
-			{
-				"--product-card-skeleton-gallery-cols": numOfColumns,
-			} as React.CSSProperties
-		}
-		className="product-card-skeleton-gallery"
-		>
+		<div className={clsx('product-card-skeleton-gallery', className)}>
 			{Array.from({ length: productCardSkeletonSize }).map((_) => (
 				<ProductCardSkeleton key={useId()} />
 			))}

@@ -42,10 +42,13 @@ const ProductGrid = ({
 					</span>
 					<ProductGridButton disabled={true} buttonType={pageType} />
 				</div>
-				<ProductCardSkeletonGallery numOfColumns={isPageTypeViewOnly ? 4 : 3} />
+				<ProductCardSkeletonGallery
+					className={clsx(!isPageTypeViewOnly && "is-filterable")}
+				/>
 			</div>
 		);
 	}
+
 	return (
 		<>
 			<div className={clsx("flex flex-col w-full bg-white ", className)}>

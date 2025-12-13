@@ -8,7 +8,7 @@ type ProductPageProps = {
 }
 
 export default async function ProductPage({ params }: ProductPageProps) {
-  const { productId } = params
+  const { productId } = await params
   const url = `https://www.greatfrontend.com/api/projects/challenges/e-commerce/products/${productId}`
   const data = await fetch(url)
   const product = await data.json()

@@ -1,0 +1,14 @@
+:root {
+  --white: #ffffff;
+  --neutral-200: #e6e6e6;
+  --neutral-300: #d4d4d4;
+  --neutral-400: #a3a3a3;
+  --neutral-600: #525252;
+  --neutral-500: #703d3d;
+  --neutral-900: #171717;
+  --indigo-700: #4338ca;
+  --indigo-600: rgb(79, 70, 299);
+  --yellow-400: #facc15;
+  --yellow-600: #ca8a04;
+  --orange-600: #ea580c;
+}

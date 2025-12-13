@@ -1,4 +1,4 @@
-import { image } from '../../types/ProductDetailsType'
+import type { image } from '../../types/ProductDetailsType'
 interface ProductGalleryProps {
   images: image[]
   selectedPicture: number
